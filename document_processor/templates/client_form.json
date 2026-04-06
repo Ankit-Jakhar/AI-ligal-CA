@@ -1,0 +1,86 @@
+{
+    "form_name": "Add New Client",
+    "form_id": "client_registration",
+    "fields": [
+        {
+            "field_id": "client_name",
+            "label": "Client Name",
+            "type": "text",
+            "auto_fill": true,
+            "source_documents": ["aadhar_card", "pan_card", "passport"],
+            "extraction_key": "name"
+        },
+        {
+            "field_id": "email",
+            "label": "Email",
+            "type": "email",
+            "auto_fill": false
+        },
+        {
+            "field_id": "phone",
+            "label": "Phone",
+            "type": "text",
+            "auto_fill": false
+        },
+        {
+            "field_id": "client_type",
+            "label": "Client Type",
+            "type": "dropdown",
+            "auto_fill": false,
+            "options": ["Individual", "Company", "Partnership", "LLP"]
+        },
+        {
+            "field_id": "company_name",
+            "label": "Company Name",
+            "type": "text",
+            "auto_fill": true,
+            "source_documents": ["gst_certificate", "company_registration"],
+            "extraction_key": "business_name"
+        },
+        {
+            "field_id": "tax_id",
+            "label": "Tax ID",
+            "type": "text",
+            "auto_fill": true,
+            "source_documents": ["pan_card"],
+            "extraction_key": "pan_number",
+            "validation": "pan_format"
+        },
+        {
+            "field_id": "date_of_birth",
+            "label": "Date of Birth",
+            "type": "date",
+            "auto_fill": true,
+            "source_documents": ["aadhar_card", "passport"],
+            "extraction_key": "dob"
+        },
+        {
+            "field_id": "address",
+            "label": "Address",
+            "type": "textarea",
+            "auto_fill": true,
+            "source_documents": ["aadhar_card"],
+            "extraction_key": "address"
+        },
+        {
+            "field_id": "referral_source",
+            "label": "Referral Source",
+            "type": "text",
+            "auto_fill": false
+        },
+        {
+            "field_id": "notes",
+            "label": "Notes",
+            "type": "textarea",
+            "auto_fill": false
+        },
+        {
+            "field_id": "status",
+            "label": "Status",
+            "type": "dropdown",
+            "auto_fill": false,
+            "default": "Active",
+            "options": ["Active", "Inactive"]
+        }
+    ]
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegalMind AI — Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- ── Sidebar ──────────────────────────────────── -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon"><i data-lucide="scale"></i></div>
+                <div class="logo-text">
+                    <span class="logo-title">LegalMind</span>
+                    <span class="logo-subtitle">AI Platform</span>
+                </div>
+            </div>
+            <button class="sidebar-toggle" id="sidebarToggle"><i data-lucide="panel-left-close"></i></button>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebarNav">
+            <div class="nav-section-label">Main</div>
+            <a href="#" class="nav-item active" data-page="overview">
+                <i data-lucide="layout-dashboard"></i><span>Overview</span>
+            </a>
+            <a href="#" class="nav-item" data-page="agents">
+                <i data-lucide="bot"></i><span>Agents</span>
+            </a>
+            <a href="#" class="nav-item" data-page="chat">
+                <i data-lucide="message-square"></i><span>AI Chat</span>
+            </a>
+
+            <div class="nav-section-label">Modules</div>
+            <a href="#" class="nav-item" data-page="cases">
+                <i data-lucide="briefcase"></i><span>Cases</span>
+            </a>
+            <a href="#" class="nav-item" data-page="clients">
+                <i data-lucide="users"></i><span>Clients</span>
+            </a>
+            <a href="#" class="nav-item" data-page="billing">
+                <i data-lucide="indian-rupee"></i><span>Billing</span>
+            </a>
+            <a href="#" class="nav-item" data-page="compliance">
+                <i data-lucide="shield-check"></i><span>Compliance</span>
+            </a>
+            <a href="#" class="nav-item" data-page="research">
+                <i data-lucide="book-open"></i><span>Legal Research</span>
+            </a>
+
+            <div class="nav-section-label">Tools</div>
+            <a href="#" class="nav-item" data-page="documents">
+                <i data-lucide="file-scan"></i><span>Document Processor</span>
+            </a>
+            <a href="#" class="nav-item" data-page="tools">
+                <i data-lucide="wrench"></i><span>All Tools</span>
+            </a>
+
+            <div class="nav-section-label">System</div>
+            <a href="#" class="nav-item" data-page="pipeline">
+                <i data-lucide="workflow"></i><span>Pipeline View</span>
+            </a>
+            <a href="#" class="nav-item" data-page="llmconfig">
+                <i data-lucide="cpu"></i><span>LLM Config</span>
+            </a>
+            <a href="#" class="nav-item" data-page="tokens">
+                <i data-lucide="bar-chart-3"></i><span>Token Usage</span>
+            </a>
+            <a href="#" class="nav-item" data-page="a2a">
+                <i data-lucide="radio"></i><span>A2A Bus</span>
+            </a>
+            <a href="#" class="nav-item" data-page="config">
+                <i data-lucide="settings"></i><span>Configuration</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="env-badge" id="envBadge">
+                <i data-lucide="circle-dot"></i>
+                <span>Development</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ── Main Content ─────────────────────────────── -->
+    <main class="main-content" id="mainContent">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="mobile-menu-btn" id="mobileMenuBtn"><i data-lucide="menu"></i></button>
+                <h1 class="page-title" id="pageTitle">Overview</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="health-indicator" id="healthIndicator">
+                    <span class="health-dot"></span>
+                    <span class="health-text">Checking...</span>
+                </div>
+                <div class="tenant-selector">
+                    <select id="tenantSelect" class="select-input">
+                        <option value="TENANT-001">Sharma & Associates</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Container -->
+        <div class="page-container" id="pageContainer">
+            <!-- Pages loaded dynamically via JS -->
+        </div>
+    </main>
+
+    <!-- ── Toast Container ──────────────────────────── -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
